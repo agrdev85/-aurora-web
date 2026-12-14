@@ -1,5 +1,5 @@
 window.AURORA_SITE = {
-  repoUrl: "https://github.com/agrdev85/Aurora-Shell",
+  repoUrl: "https://github.com/agrdev85/-aurora-web",
   releasesUrl: "https://github.com/agrdev85/Aurora-Shell/releases",
   siteUrl: "https://agrdev85.github.io/Aurora-Shell/",
   donation: {
@@ -11,8 +11,8 @@ window.AURORA_SITE = {
     minAmount: 2
   },
   supabase: {
-    url: "https://TU-PROYECTO.supabase.co",
-    anonKey: "TU_SUPABASE_ANON_KEY",
+    url: "https://bkpdgduzxabvhvuvvkds.supabase.co",
+    anonKey: "sb_publishable_7CLcAMpXzoZg5z0s2zdSSQ_fw5LjQOH",
     functionName: "donation-submit"
   }
 };
